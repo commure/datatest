@@ -7,7 +7,7 @@ env:
 jobs:
   rustfmt:
     name: Verify formatting
-    runs-on: ubuntu-latest
+    runs-on: commure-rops-4c8g
     steps:
       - name: Checkout sources
         uses: actions/checkout@v1
@@ -31,7 +31,7 @@ jobs:
     strategy:
       matrix:
         os:
-          - ubuntu-latest
+          - commure-rops-4c8g
           - windows-latest
           - macos-latest
     runs-on: ${{ matrix.os }}
